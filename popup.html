@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>TLDers</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <span class="brand">TLDers</span>
+    <span class="tagline">Domain price checker</span>
+  </header>
+
+  <form id="lookup-form">
+    <input id="tld-input" type="text" placeholder="e.g. com, .io, example.dev" autocomplete="off" autofocus />
+    <button type="submit">Check price</button>
+  </form>
+
+  <div id="result"></div>
+
+  <section id="account" hidden>
+    <p id="account-status"></p>
+    <form id="key-form">
+      <input id="key-input" type="password" placeholder="Paste your TLDers API key" autocomplete="off" />
+      <button type="submit">Save</button>
+    </form>
+    <p class="hint">
+      Signed-in accounts get higher limits, renewal prices, price alerts and domain expiry monitoring.
+      <a href="https://www.tlders.com/developers" target="_blank" rel="noopener noreferrer">Get a key</a>
+    </p>
+    <button type="button" id="key-remove" class="link" hidden>Remove key</button>
+  </section>
+
+  <footer>
+    <a href="https://www.tlders.com" target="_blank" rel="noopener noreferrer">tlders.com</a>
+    <button type="button" id="account-toggle" class="link">Account</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

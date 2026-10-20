@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 300px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #18181b;
+  background: #fff;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 14px 16px 10px;
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.tagline {
+  font-size: 11px;
+  color: #71717a;
+}
+
+#lookup-form {
+  display: flex;
+  gap: 6px;
+  padding: 12px 16px;
+}
+
+#tld-input {
+  flex: 1;
+  padding: 7px 10px;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+#tld-input:focus {
+  outline: 2px solid #18181b;
+  outline-offset: -1px;
+}
+
+button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #18181b;
+  color: #fafafa;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #27272a;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+#result {
+  padding: 0 16px 16px;
+  font-size: 13px;
+  min-height: 20px;
+}
+
+#result .status {
+  color: #71717a;
+}
+
+#result .error {
+  color: #b91c1c;
+}
+
+.registrar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #f4f4f5;
+}
+
+.registrar-row:last-child {
+  border-bottom: none;
+}
+
+.registrar-row .name {
+  font-weight: 600;
+}
+
+.registrar-row .price {
+  font-weight: 700;
+}
+
+.registrar-row a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.registrar-row a:hover {
+  text-decoration: underline;
+}
+
+.stats-line {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #e4e4e7;
+  color: #71717a;
+  font-size: 11px;
+}
+
+.compare-link {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #18181b;
+  text-decoration: none;
+}
+
+.compare-link:hover {
+  text-decoration: underline;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-top: 1px solid #e4e4e7;
+}
+
+footer a {
+  font-size: 11px;
+  color: #71717a;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+button.link {
+  padding: 0;
+  background: none;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+button.link:hover {
+  background: none;
+  text-decoration: underline;
+}
+
+#account {
+  padding: 4px 16px 8px;
+  border-top: 1px solid #e4e4e7;
+  font-size: 12px;
+}
+
+#account[hidden] {
+  display: none;
+}
+
+#key-form {
+  display: flex;
+  gap: 6px;
+}
+
+#key-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+#account .hint,
+#account-status {
+  color: #71717a;
+  font-size: 11px;
+  margin: 8px 0;
+}
+
+#account-status.ok {
+  color: #15803d;
+}
+
+#account-status.bad {
+  color: #b91c1c;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 8px 0 4px;
+}
+
+.actions button {
+  padding: 4px 8px;
+  font-size: 11px;
+  background: #f4f4f5;
+  color: #18181b;
+  border: 1px solid #d4d4d8;
+}
+
+.actions button:hover {
+  background: #e4e4e7;
+}
+
+.renew {
+  color: #71717a;
+  font-size: 11px;
+}
+
+.note {
+  font-size: 11px;
+  color: #71717a;
+  margin: 4px 0 0;
+}

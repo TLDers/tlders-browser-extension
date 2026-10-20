@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "TLDers — Domain Price Checker",
+  "version": "1.1.0",
+  "description": "See the cheapest registrar for any domain extension while you browse — powered by TLDers.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.tlders.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.namecheap.com/domains/*",
+        "https://www.godaddy.com/domainsearch/*",
+        "https://porkbun.com/checkout/*",
+        "https://www.dynadot.com/domain/*",
+        "https://www.namesilo.com/domain-results*",
+        "https://www.name.com/domain/search/*",
+        "https://www.hover.com/domains/*",
+        "https://www.squarespace.com/domain/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
