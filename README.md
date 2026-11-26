@@ -98,3 +98,9 @@ background.js         Service worker — does the actual fetch for content
                        to the host page's CSP and would otherwise be blocked
 icons/                16/32/48/128px icons
 ```
+
+## More from TLDers
+
+- [WordPress plugin](https://wordpress.org/plugins/tlders-domain-prices/) (free)
+- [Codester shop](https://www.codester.com/tlders/shop) (PHP script and mobile apps)
+- [All products](https://www.tlders.com/products)
